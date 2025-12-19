@@ -16,7 +16,7 @@ O objetivo do projeto é replicar metodologias descritas em artigos científicos
 - Artigo científico em desenvolvimento  
 
 ## Dataset
-- [**Skin Cancer de mama: HAM10000 - a large collection of multi-source dermatoscopic images of pigmented lesions**](https://www.kaggle.com/datasets/paultimothymooney/breast-histopathology-images/data)
+-[Breast Cancer: Breast Histopathology Images (IDC) — a large collection of histopathological images of breast tissue](https://www.kaggle.com/datasets/paultimothymooney/breast-histopathology-images/data)
 
 ## Objetivo
 Desenvolver um modelo de deep learning capaz de classificar imagens histopatológicas de câncer de mama, distinguindo tecidos IDC positivos e negativos, e disponibilizar essa solução em uma aplicação acessível para fins educacionais e de pesquisa.
